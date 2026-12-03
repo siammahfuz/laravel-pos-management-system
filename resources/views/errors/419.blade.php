@@ -1,0 +1,6 @@
+@extends('errors.layout')
+@section('title', '419 Session Expired')
+@section('code', '419')
+@section('heading', 'Session expired')
+@section('icon', 'bi-hourglass-split')
+@section('message', 'Your session has expired for security reasons. Please sign in again and retry the action.')
